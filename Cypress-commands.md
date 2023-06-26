@@ -5,8 +5,9 @@ npm -i init
 ### install cypress
 npm install cypress --save-dev
 
-### open cypress
+### open/run cypress
 node_modules\.bin\cypress open
+node_modules\.bin\cypress run
 
 ## Test case syntax
 describe('My First Test', () => {
