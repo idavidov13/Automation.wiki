@@ -13,6 +13,7 @@ node_modules\.bin\cypress run
 id = checkBox => cy.get("#checkBox")
 class = "ui-menu-item" => cy.get(".ui-menu-item")
 value = "radio2" => cy.get("[value='radio2']")
+nth-child = "tr td":nth-child(2)
 
 ## Test case syntax
 describe('My First Test', () => {
