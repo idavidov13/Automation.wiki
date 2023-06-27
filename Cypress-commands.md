@@ -11,7 +11,8 @@ node_modules\.bin\cypress run
 
 ## Making CSS from HTML code
 id = checkBox => cy.get("#checkBox")
-class= "ui-menu-item" => cy.get(".ui-menu-item")
+class = "ui-menu-item" => cy.get(".ui-menu-item")
+value = "radio2" => cy.get("[value='radio2']")
 
 ## Test case syntax
 describe('My First Test', () => {
