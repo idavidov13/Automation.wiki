@@ -9,6 +9,10 @@ npm install cypress --save-dev
 node_modules\.bin\cypress open
 node_modules\.bin\cypress run
 
+## Making CSS from HTML code
+id = checkBox => cy.get("#checkBox")
+class= "ui-menu-item" => cy.get(".ui-menu-item")
+
 ## Test case syntax
 describe('My First Test', () => {
   it('Does not do much!', () => {
