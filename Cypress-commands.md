@@ -6,8 +6,8 @@ npm -i init
 npm install cypress --save-dev
 
 ### open/run cypress
-node_modules\.bin\cypress open
-node_modules\.bin\cypress run
+node_modules/.bin/cypress open
+node_modules/.bin/cypress run
 
 ## Making CSS from HTML code
 id = checkBox => cy.get("#checkBox")
